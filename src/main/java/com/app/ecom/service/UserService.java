@@ -41,6 +41,7 @@ public class UserService {
 
     public void createUser(UserRequest userRequest){
         User user = new User();
+        System.out.println("User Log"+user);
         updateUserFromRequest(user, userRequest);
         userRepository.save(user);
     }
